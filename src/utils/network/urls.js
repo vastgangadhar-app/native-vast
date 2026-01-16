@@ -9,7 +9,7 @@ export const APP_URLS = {
   DownloadAPK: '/Home/DownloadAPK',
   recentTx: 'Retailer/api/data/_Recent_Transaction?topentry=',
   DownloadAPK: '/Home/DownloadAPK',
-  current_version: 'Common/api/data/Check_Android_Current_Version?vs_no=7',
+  current_version: 'Common/api/data/Check_Android_Current_Version?vs_no=7',    
   version: '2.0.1',
   AepsBankInfo: 'AEPS/api/data/AepsBankInfo',
   AddharPanStatus: 'api/Account/AAdharPan_Status?userid',
